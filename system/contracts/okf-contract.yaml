@@ -74,10 +74,6 @@ path_rules:
   - match: "07_Spells/Spells/**"
     okf_type: Spell
     required_fields: *core
-  - match: "07_Spells/Spells_A-Z/**"
-    okf_type: Reference
-    required_fields: *core
-    notes: "Compiled A-Z duplicate of Spells/"
   - match: "08_Gamemastering/Conditions/**"
     okf_type: Condition
     required_fields: *core
@@ -96,15 +92,7 @@ path_rules:
   - match: "09_Magic_Items/Magic_Items/**"
     okf_type: MagicItem
     required_fields: *core
-  - match: "09_Magic_Items/Magic_Items_A-Z/**"
-    okf_type: Reference
-    required_fields: *core
-    notes: "Compiled A-Z duplicate of Magic_Items/"
   - match: "10_Monsters/Monsters/**"
     okf_type: Monster
     required_fields: *core
     notes: "Also holds two Rule docs (Customizing_NPCs_(NPC).md, Half-Dragon_Template.md); soft enforcement keeps their own okf_type."
-  - match: "10_Monsters/Monsters_A-Z/**"
-    okf_type: Reference
-    required_fields: *core
-    notes: "Compiled A-Z duplicate of Monsters/"

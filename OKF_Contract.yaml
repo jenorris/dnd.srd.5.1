@@ -198,7 +198,7 @@ okf_types:
     fields: {}
 
   Reference:
-    description: Compiled alphabetical duplicates (Spells_A-Z/, Magic_Items_A-Z/, Monsters_A-Z/) and single-sample docs (Feats.md, Artifacts.md). Intentionally redundant with the canonical per-entity files; not meant to be split further.
+    description: Single-sample or whole-corpus reference docs (Feats.md, Spell_Lists.md, Spell_Lists_Wikilinked.md, Legal.md). Alphabetical A-Z views of spells, magic items and monsters are not source files; they are a generated output of system/contracts/presentation-contract.yaml.
     fields: {}
 
 # ---------------------------------------------------------------------------

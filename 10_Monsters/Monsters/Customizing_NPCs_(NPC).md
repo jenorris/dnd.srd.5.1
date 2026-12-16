@@ -1,7 +1,7 @@
 ---
 title: "Customizing NPCs"
 okf_type: Rule
-description: "There are many easy ways to customize the NPCs in this appendix for your home campaign."
+description: "This section contains statistics for various humanoid non-player characters (NPCs) that adventurers might encounter during a campaign, including lowly commoners and mighty archmages."
 category: "Monsters"
 tags: [dnd, srd, monsters]
 timestamp: "2026-08-03T00:00:00Z"
@@ -11,6 +11,8 @@ source: SRD 5.1
 ---
 
 ### Customizing NPCs
+
+This section contains statistics for various humanoid non-player characters (NPCs) that adventurers might encounter during a campaign, including lowly commoners and mighty archmages. These stat blocks can be used to represent both human and nonhuman NPCs.
 
 There are many easy ways to customize the NPCs in this appendix for your home campaign.
 
