@@ -1,5 +1,5 @@
 ---
-title: "Druid"
+title: "Druid (NPC)"
 okf_type: Monster
 description: "Cantrips (at will): druidcraft, produce flame, shillelagh"
 subtype: "Medium humanoid (any race), any alignment"

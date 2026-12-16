@@ -1,0 +1,61 @@
+# Presentation contract for the SRD 5.1 corpus (draft presentation-contract shape, v0.1).
+#
+# Says how a site shows these notes. The type list itself comes from the OKF
+# contract below; this file only adds box fields, index grouping, edges and
+# excludes. No tiers: the SRD is public (CC-BY-4.0).
+#
+# Alphabetical (A-Z) views are not source files. Each type index page lists
+# its notes sorted by title, inside each index_group_by group; a type with no
+# index_group_by gets one A-Z list. That ordering is the type index default,
+# so this file declares no alphabetical grouping key.
+
+presentation_version: "0.1"
+okf_contract: system/contracts/okf-contract.yaml
+
+types:
+  Race:
+    box: [size, speed, languages, darkvision_range]
+  Class:
+    box: [hit_die, armor_proficiencies, weapon_proficiencies, saving_throw_proficiencies]
+  Spell:
+    box: [level, school, casting_time, range, components, duration, concentration, ritual]
+    index_group_by: [level]
+  Monster:
+    box: [size, creature_type, challenge_rating, armor_class, hit_points]
+    index_group_by: [creature_type]
+  MagicItem:
+    box: [rarity, item_category, attunement]
+    index_group_by: [rarity]
+  GearItem:
+    box: [cost, weight, subcategory]
+    index_group_by: [subcategory]
+  Tool:
+    box: [cost, weight, subcategory]
+    index_group_by: [subcategory]
+  Poison:
+    box: [poison_type, price, dc]
+    index_group_by: [poison_type]
+  Disease:
+    box: [dc]
+  Trap:
+    box: [trap_type, dc, damage]
+    index_group_by: [trap_type]
+  Deity:
+    box: [pantheon, deity_title, alignment, domains, symbol]
+    index_group_by: [pantheon]
+  Condition:
+    box: []
+  Equipment:
+    box: []
+  Rule:
+    box: []
+  Reference:
+    box: []
+
+# The corpus has no *_id link fields today; pages connect by body links.
+edges:
+  - { field: related,    label: Related,    rank: 1 }
+  - { field: supersedes, label: Supersedes, inverse: Superseded by, rank: 1 }
+body_links: { label: Links to, rank: 0 }
+
+exclude: ["system/**"]

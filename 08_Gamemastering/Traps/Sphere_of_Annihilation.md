@@ -1,5 +1,5 @@
 ---
-title: "Sphere of Annihilation"
+title: "Sphere of Annihilation (Trap)"
 okf_type: Trap
 description: "Magical, impenetrable darkness fills the gaping mouth of a stone face carved into a wall."
 trap_type: Magic

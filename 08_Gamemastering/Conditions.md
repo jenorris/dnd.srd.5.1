@@ -20,6 +20,10 @@ If multiple effects impose the same condition on a creature, each instance of th
 
 The following definitions specify what happens to a creature while it is subjected to a condition.
 
+Individual condition write-ups live in [`Conditions/`](Conditions/), one file per condition; exhaustion includes its level table.
+
+**Conditions:** [Blinded](Conditions/Blinded.md), [Charmed](Conditions/Charmed.md), [Deafened](Conditions/Deafened.md), [Exhaustion](Conditions/Exhaustion.md), [Frightened](Conditions/Frightened.md), [Grappled](Conditions/Grappled.md), [Incapacitated](Conditions/Incapacitated.md), [Invisible](Conditions/Invisible.md), [Paralyzed](Conditions/Paralyzed.md), [Petrified](Conditions/Petrified.md), [Poisoned](Conditions/Poisoned.md), [Prone](Conditions/Prone.md), [Restrained](Conditions/Restrained.md), [Stunned](Conditions/Stunned.md), [Unconscious](Conditions/Unconscious.md)
+
 ## Blinded
 
 - A blinded creature can't see and automatically fails any ability check that requires sight.

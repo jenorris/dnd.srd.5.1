@@ -179,6 +179,11 @@ okf_types:
       domains: {type: list<string>}
       symbol: {type: string}
 
+  Condition:
+    directory: 08_Gamemastering/Conditions/
+    note: "One file per condition from Conditions.md (14 conditions plus Exhaustion with its level table). Conditions.md stays as the compiled doc. Universal fields only; the rules text is prose bullets with no structured stats."
+    fields: {}
+
   # ---------------------------------------------------------------------------
   # Non-entity types: compiled/reference docs. Universal fields only — no
   # extra structured fields, since these are prose or category indexes
@@ -193,7 +198,7 @@ okf_types:
     fields: {}
 
   Reference:
-    description: Compiled alphabetical duplicates (Spells_A-Z/, Magic_Items_A-Z/, Monsters_A-Z/) and single-sample docs (Feats.md, Artifacts.md). Intentionally redundant with the canonical per-entity files; not meant to be split further.
+    description: Single-sample or whole-corpus reference docs (Feats.md, Spell_Lists.md, Spell_Lists_Wikilinked.md, Legal.md). Alphabetical A-Z views of spells, magic items and monsters are not source files; they are a generated output of system/contracts/presentation-contract.yaml.
     fields: {}
 
 # ---------------------------------------------------------------------------

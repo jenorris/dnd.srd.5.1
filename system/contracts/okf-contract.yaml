@@ -1,0 +1,98 @@
+# Apo OKF contract for the SRD 5.1 corpus.
+#
+# Machine-readable translation of OKF_Contract.yaml (the human-readable
+# schema at the repo root, which stays the reference for field meanings).
+# Apo reads this file when the repo is a vault root.
+#
+# Every type here is reference content: no profile and no path rule sets a
+# `class`, so edits to SRD files never create history sidecars.
+#
+# field_types: number | text | list (Apo coerces set_field values to these).
+
+okf_version: "0.2"
+type_field: okf_type
+default_enforcement: soft
+
+type_profiles:
+  Race:
+    field_types: {speed: number, darkvision_range: number, tags: list}
+  Class:
+    field_types: {tags: list}
+  Spell:
+    field_types: {level: number, tags: list}
+  Monster:
+    field_types:
+      armor_class: number
+      hit_points: number
+      str: number
+      dex: number
+      con: number
+      int: number
+      wis: number
+      cha: number
+      passive_perception: number
+      xp: number
+      tags: list
+  MagicItem:
+    field_types: {tags: list}
+  GearItem:
+    field_types: {tags: list}
+  Tool:
+    field_types: {tags: list}
+  Poison:
+    field_types: {dc: number, tags: list}
+  Disease:
+    field_types: {dc: number, tags: list}
+  Trap:
+    field_types: {dc: number, tags: list}
+  Deity:
+    field_types: {domains: list, tags: list}
+  Condition:
+    field_types: {tags: list}
+  Equipment:
+    field_types: {tags: list}
+  Rule:
+    field_types: {tags: list}
+  Reference:
+    field_types: {tags: list}
+
+# Universal OKF core, required on every typed file.
+# (title, okf_type, description, category, tags, timestamp, permalink, status, source)
+path_rules:
+  - match: "01_Races/Races/**"
+    okf_type: Race
+    required_fields: &core [title, okf_type, description, category, tags, timestamp, permalink, status, source]
+  - match: "02_Classes/**"
+    okf_type: Class
+    required_fields: *core
+  - match: "04_Equipment/GearItem/**"
+    okf_type: GearItem
+    required_fields: *core
+  - match: "04_Equipment/Tool/**"
+    okf_type: Tool
+    required_fields: *core
+  - match: "07_Spells/Spells/**"
+    okf_type: Spell
+    required_fields: *core
+  - match: "08_Gamemastering/Conditions/**"
+    okf_type: Condition
+    required_fields: *core
+  - match: "08_Gamemastering/Deities/**"
+    okf_type: Deity
+    required_fields: *core
+  - match: "08_Gamemastering/Diseases/**"
+    okf_type: Disease
+    required_fields: *core
+  - match: "08_Gamemastering/Poisons/**"
+    okf_type: Poison
+    required_fields: *core
+  - match: "08_Gamemastering/Traps/**"
+    okf_type: Trap
+    required_fields: *core
+  - match: "09_Magic_Items/Magic_Items/**"
+    okf_type: MagicItem
+    required_fields: *core
+  - match: "10_Monsters/Monsters/**"
+    okf_type: Monster
+    required_fields: *core
+    notes: "Also holds two Rule docs (Customizing_NPCs_(NPC).md, Half-Dragon_Template.md); soft enforcement keeps their own okf_type."
