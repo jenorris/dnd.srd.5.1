@@ -179,6 +179,11 @@ okf_types:
       domains: {type: list<string>}
       symbol: {type: string}
 
+  Condition:
+    directory: 08_Gamemastering/Conditions/
+    note: "One file per condition from Conditions.md (14 conditions plus Exhaustion with its level table). Conditions.md stays as the compiled doc. Universal fields only; the rules text is prose bullets with no structured stats."
+    fields: {}
+
   # ---------------------------------------------------------------------------
   # Non-entity types: compiled/reference docs. Universal fields only — no
   # extra structured fields, since these are prose or category indexes
