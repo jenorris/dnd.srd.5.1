@@ -1,4 +1,4 @@
-# Presentation contract for the SRD 5.1 corpus (docs-builder ADR 0002 draft shape).
+# Presentation contract for the SRD 5.1 corpus (draft presentation-contract shape, v0.1).
 #
 # Says how a site shows these notes. The type list itself comes from the OKF
 # contract below; this file only adds box fields, index grouping, edges and
